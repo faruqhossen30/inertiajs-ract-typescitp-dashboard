@@ -1,5 +1,6 @@
 import { PageProps } from '@/types';
 import { Head, Link } from '@inertiajs/react';
+import { Button } from '@/Components/ui/button';
 
 export default function Welcome({
     auth,
@@ -70,6 +71,9 @@ export default function Welcome({
                         </header>
 
                         <main className="mt-6">
+                            <div className="mb-4 flex justify-center">
+                                <Button>Shadcn Button</Button>
+                            </div>
                             <div className="grid gap-6 lg:grid-cols-2 lg:gap-8">
                                 <a
                                     href="https://laravel.com/docs"
